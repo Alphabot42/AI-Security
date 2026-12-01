@@ -31,10 +31,10 @@ Historical ID 5837 received explicit QR-only recovery because an unrestricted ba
 - ResNet18: torchvision public pretrained weights, with the notebook's declared grayscale/small-stem adapter.
 - PyTorch, torchvision, Hugging Face Transformers, scikit-learn, XGBoost, OpenCV, ZXing and tldextract provide established implementations. Architectures, projected-gradient attacks and bootstrap/calibration methods are not novel inventions claimed by this experiment.
 
-## Contribution and assistance
+## Contribution
 
 This study documents prior-exposure inventory control, recurrence-group exclusions, fixed-model transfer, a separate pipeline refit, common-cohort BERT/URL/image comparisons, limited representation searches, payload-preserving digital PGD, calibration transfer and traceable exports. It remains exploratory and does not establish a new attack, a new model architecture or production readiness.
 
-The wider quishing lab was inspired by Hamza Kondah. Code and explanations were developed with substantial ChatGPT assistance; candidate ideas were also discussed with Claude and Kimi in the broader research history. Natacha executed the experiments and supplied the executed notebook and laboratory artifacts. Publication preparation preserves the executable code and records integrity/loading checks without retraining or recalibration.
+The wider quishing lab was inspired by Hamza Kondah. Publication preparation preserves the executable code and records integrity/loading checks without retraining or recalibration.
 
 No new license is introduced for the existing repository, pretrained assets or dependencies by this review folder. Their respective attribution and terms remain applicable.

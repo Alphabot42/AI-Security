@@ -19,8 +19,8 @@ The study uses established character TF-IDF/logistic regression, lexical XGBoost
 
 The contribution is the documented source pairing and audit, recurrence grouping, common-cohort comparison, payload-aware stored-file attack checks, calibration assessment and export of measured research artifacts. The initial wider quishing lab was inspired by Hamza Kondah.
 
-## Assistance and execution
+## Publication preparation
 
-Code and explanations were developed with substantial ChatGPT assistance. Natacha executed the experiments in the lab environment and supplied the executed notebook for review. Publication preparation adds documentation and display-derived evidence without changing the recorded code or fitting models again.
+Publication preparation adds documentation and display-derived evidence without changing the recorded code or fitting models again.
 
 Pretrained weights, dependencies, datasets and existing repository material retain their respective attribution and terms. No new license is introduced by this review folder.

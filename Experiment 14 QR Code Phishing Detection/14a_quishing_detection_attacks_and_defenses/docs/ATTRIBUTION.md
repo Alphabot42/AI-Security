@@ -41,11 +41,6 @@ This lab was inspired by an idea from Hamza Kondah.
 The implementations are study-specific experiments. A named established method
 does not validate this study's measurements or certify its detector.
 
-## Authorship and assistance
+## Study scope
 
-Natacha executed the experiments in the lab environment and supplied the recorded notebooks.
-ChatGPT substantially assisted in writing code and explanations. Claude and Kimi
-were also used to discuss candidate ideas. The notebooks and report record
-successful checks, failed approaches, methodological corrections and remaining
-limits. AI assistance is disclosed without assigning originality to established
-methods or the upstream dataset.
+The notebooks and report record successful checks, failed approaches, methodological corrections and remaining limits. Established methods and the upstream dataset retain their respective attribution.

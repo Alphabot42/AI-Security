@@ -154,7 +154,7 @@ production readiness. URLBERT was considered but not evaluated.
 - [Frozen models and verification inputs](models/README.md).
 - [Reproduction instructions](docs/REPRODUCIBILITY.md).
 - [Full artifact verification](evidence/quishing_v1/README.md).
-- [Method, dataset and assistance attribution](docs/ATTRIBUTION.md).
+- [Method and dataset attribution](docs/ATTRIBUTION.md).
 - [Recorded QA summaries](evidence/README.md).
 - [Release status](docs/PUBLICATION_STATUS.md).
 
@@ -164,15 +164,9 @@ uses the included frozen exported package. The source dataset remains available
 from its authors for research training; it is not required to replay the included
 frozen-inference verification fixtures.
 
-## Attribution and assistance
+## Attribution
 
 The dataset is by **Fouad Trad and Ali Chehab** and is distributed by its authors
 under **CC BY 4.0**. Dataset selection and transformed or regenerated QR fixtures
 are adaptations; attribution and source links are in
 [ATTRIBUTION.md](docs/ATTRIBUTION.md). This lab was inspired by an idea from Hamza Kondah.
-
-Code and explanations were developed with substantial assistance from ChatGPT;
-candidate ideas were also discussed using Claude and Kimi. Natacha executed the
-experiments in the lab environment and supplied the executed notebooks for review. The V1
-contribution is the documented comparison, failure analysis, attack–correction
-cycles and reproduction evidence, with established methods attributed.
