@@ -18,7 +18,7 @@ This directory contains **notebook 05**. The previously published study remains 
 
 ## Recorded results
 
-The supplied execution completed **26/26 code cells without recorded error outputs**. Some stages can reuse previously verified artifacts. Publication preparation preserved every code cell and did not rerun training or inference.
+The supplied execution completed **26/26 code cells without recorded error outputs**. Some stages can reuse previously verified artifacts. Publication preparation preserved every code cell and did not rerun training or the full test evaluation. Export loading and local inference were checked separately, as recorded below.
 
 The final test has **121,488 records**: 75,365 assigned malicious and 46,123 assigned benign. At thresholds calibrated for a 5% URL false-positive target:
 
