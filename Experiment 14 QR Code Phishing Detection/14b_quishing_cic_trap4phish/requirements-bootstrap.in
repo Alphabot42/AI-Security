@@ -1,0 +1,14 @@
+# Notebook 05 missing-package defaults, not a recorded-environment lock.
+# Preserve an appropriate existing PyTorch/CUDA + torchvision installation.
+numpy==2.2.3
+pandas==2.2.3
+scikit-learn==1.6.1
+Pillow==11.1.0
+opencv-python-headless==4.11.0.86
+zxing-cpp==2.3.0
+tldextract==5.3.0
+joblib==1.4.2
+qrcode==8.2
+xgboost==2.1.4
+matplotlib==3.10.0
+ipykernel

@@ -1,0 +1,8 @@
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.8.0
+joblib==1.5.3
+Pillow==12.2.0
+torch==2.5.1
+xgboost==3.2.0
+torchvision==0.20.1

@@ -1,0 +1,5 @@
+model,epsilon,eligible_sources,valid_evasions,preserved_payloads,conditional_evasion_rate
+resnet18_small_stem_seed42,0.025,116,53,116,0.45689655172413796
+resnet18_small_stem_seed42,0.05,116,114,116,0.9827586206896551
+resnet18_small_stem_seed42,0.1,116,116,116,1.0
+resnet18_small_stem_seed42,0.2,116,116,116,1.0

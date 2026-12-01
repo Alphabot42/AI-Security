@@ -1,0 +1,17 @@
+{
+  "source_name": "05_quishing_v3_cic_trap4phish.ipynb",
+  "source_sha256": "8e0222c0ebfcd4c8692eb0376d4909f6c49237abbff82fbd7407e098ddadedcf",
+  "publication_sha256": "630504773b90f008d4d43ef839c91e2f32f8e1ec57659edaec955363425ac1dc",
+  "code_cells": 26,
+  "executed_code_cells": 26,
+  "recorded_error_outputs": 0,
+  "code_source_unchanged": true,
+  "changes": [
+    "Publication layout note and French security takeaways added as Markdown.",
+    "Machine-specific experiment-root path generalized in textual outputs.",
+    "Security takeaway completed from verified full laboratory attack CSVs; no code cell changed."
+  ],
+  "preparation_retrained_models": false,
+  "original_run_id": "v2_01_e346878e6cf82e47",
+  "performance_replayed_during_preparation": false
+}

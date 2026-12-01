@@ -1,0 +1,70 @@
+{
+  "EXPERIMENT_REVISION": "v2_01",
+  "SEED": 42,
+  "MODEL_SEEDS": [
+    42,
+    142,
+    242
+  ],
+  "MAX_TRAIN_ROWS": 100000,
+  "IMAGE_MODELS": [
+    "course_cnn",
+    "resnet18_small_stem"
+  ],
+  "MAX_EPOCHS": 20,
+  "EARLY_STOPPING": 5,
+  "BATCH_SIZE": 64,
+  "ATTACK_MAX_SOURCES": 200,
+  "QUERY_BUDGET": 200,
+  "PGD_STEPS": 40,
+  "PGD_RESTARTS": 3,
+  "PGD_EPSILONS": [
+    0.025,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "BOOTSTRAP_DRAWS": 2000,
+  "LEARNING_CURVE_SIZES": [
+    10000,
+    50000,
+    100000
+  ],
+  "RUN_MODELS": true,
+  "RUN_DEEP_MODELS": true,
+  "RUN_PRETRAINED_URL": false,
+  "RUN_ATTACKS": true,
+  "RUN_FINAL_TEST": true,
+  "BERT_CHECKPOINT": "google/bert_uncased_L-2_H-128_A-2",
+  "BERT_REVISION": null,
+  "code_sha256": "8e0d1b7d45553c0733b1ec747cbde8b0b740959f3a2afa4ed59a87f0b64a436c",
+  "archives": [
+    {
+      "archive": "QR_All_Malicious.zip",
+      "bytes": 365738007,
+      "sha256": "f55d546f5699489afcd9ad7dbcb3a91b36f70bf76fb6c33fb9a4b96bb52b528f"
+    },
+    {
+      "archive": "QR_All_benign.zip",
+      "bytes": 640341867,
+      "sha256": "4f4db8ec943448e64c96f3d31eaf056741f536ceea005b7c29fb46096456e6f5"
+    }
+  ],
+  "mapping_sha256": "0991d84dbcffa146b5f1082b5946c771984ee6274d4e577356b678b74f0d8a12",
+  "versions": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "scikit-learn": "1.8.0",
+    "Pillow": "12.2.0",
+    "zxing-cpp": "3.1.1",
+    "tldextract": "5.4.0",
+    "torch": "2.5.1+cu121",
+    "xgboost": "3.2.0",
+    "opencv": "4.13.0",
+    "torchvision": "0.20.1+cu121"
+  },
+  "python": "3.11.15",
+  "v1_inventory_sha256": null,
+  "v1_model_sha256": null,
+  "v1_threshold": null
+}

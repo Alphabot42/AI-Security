@@ -1,0 +1,207 @@
+[
+  {
+    "file": ".gitignore",
+    "bytes": 178,
+    "sha256": "2cbea46839875a49158d2b3122e27060afe292ad26b924fa049c2076ae24534d"
+  },
+  {
+    "file": "05_quishing_v3_cic_trap4phish.ipynb",
+    "bytes": 503277,
+    "sha256": "630504773b90f008d4d43ef839c91e2f32f8e1ec57659edaec955363425ac1dc"
+  },
+  {
+    "file": "README.md",
+    "bytes": 6302,
+    "sha256": "caf93f627972b9ca1330af1402bc591525fb084fb02cb9f0f744c977f104dc24"
+  },
+  {
+    "file": "data/README.md",
+    "bytes": 480,
+    "sha256": "bb172a5d00da21751def5aeb059b818c7590f5138ae4833636b89682cef226cf"
+  },
+  {
+    "file": "docs/ATTRIBUTION.md",
+    "bytes": 2009,
+    "sha256": "6a9383b22546d48a6d55e8e4707005f262d3013e41e7eee564c4207d73a222ef"
+  },
+  {
+    "file": "docs/REPRODUCIBILITY.md",
+    "bytes": 5054,
+    "sha256": "dfca6a704bbe050a040f4b4ae1329a7b2c2da43aa297e31aba91bdbb4864f296"
+  },
+  {
+    "file": "docs/RESULTS.md",
+    "bytes": 4358,
+    "sha256": "a5b999b47146e5aa0d6f1f2d2013e33d7ce818c1f8e7d8fb9babcf11d0ec1232"
+  },
+  {
+    "file": "docs/SECURITY_TAKEAWAYS_FR.md",
+    "bytes": 2201,
+    "sha256": "05d83bf2e28c1e2b37382b695a1b743f84d625a57d0ce5c40d7c31089ce89e44"
+  },
+  {
+    "file": "evidence/README.md",
+    "bytes": 1386,
+    "sha256": "5d66f1cbe991af4261a6d5c0d6edbfb8a17e3d94e60d0f6fc05d9174a6b52982"
+  },
+  {
+    "file": "evidence/artifact_verification.json",
+    "bytes": 3316,
+    "sha256": "621cde2ee460acb45f7c5bdd56862a1bb0b86939ceefb581c1b1a14c6d4478e1"
+  },
+  {
+    "file": "evidence/display_provenance.json",
+    "bytes": 407,
+    "sha256": "4f2f182d47675282b4166bdd0bb9670ce8450b8d8a509b5c29c60c5e6488a28d"
+  },
+  {
+    "file": "evidence/final_comparison.png",
+    "bytes": 28806,
+    "sha256": "e809f1edc262cf386e4aaf855e090f64503e0dc2a608c795c6213af6146e0a1d"
+  },
+  {
+    "file": "evidence/final_comparison_display.csv",
+    "bytes": 483,
+    "sha256": "5782673ceddd9a41e04f47736da2744965bcc4268df9bf59b52caa154d5d1ae6"
+  },
+  {
+    "file": "evidence/final_test_display.csv",
+    "bytes": 1150,
+    "sha256": "07efb8946b8bc3a5ca2d8f2365ba835d74d0cb25e79d9b1d0fb56619af42a59c"
+  },
+  {
+    "file": "evidence/notebook_provenance.json",
+    "bytes": 767,
+    "sha256": "5d0ff2847982835b16af800f85906eb15ad71c3def7f81c7fdde25a943fa6294"
+  },
+  {
+    "file": "evidence/run/TEST_OPENED.json",
+    "bytes": 144,
+    "sha256": "ce23e9619f98af51a3bb6cf63d0e5fae333c419484a8364a7e491912764acea1"
+  },
+  {
+    "file": "evidence/run/budgeted_fitting_membership.csv.gz",
+    "bytes": 3668986,
+    "sha256": "7153fb33ed9c66142750846ff8fb416b2099e4544b16b1e2f5bf06dd7407cc15"
+  },
+  {
+    "file": "evidence/run/calibration_results.csv",
+    "bytes": 1152,
+    "sha256": "50f7b529548e83dc6e14892ccfc7809c162f6e0c1b1367306575c61fc005dce2"
+  },
+  {
+    "file": "evidence/run/environment.json",
+    "bytes": 417,
+    "sha256": "cbc31dab1a28239262ee068aff321b054697e9260eee3ef1b1a1f21f5cec7d91"
+  },
+  {
+    "file": "evidence/run/evidence_ledger.csv",
+    "bytes": 414247,
+    "sha256": "f067d2b1badec0a24ced8406b3013bbbaa76074af1597839cdab73272fdcffd9"
+  },
+  {
+    "file": "evidence/run/final_test_results.csv",
+    "bytes": 1762,
+    "sha256": "e3ac4a40f24845d57014264eafc74c9fbf451711d36a36b2f2120862300711ea"
+  },
+  {
+    "file": "evidence/run/finalists.json",
+    "bytes": 1261,
+    "sha256": "ed49f6567f3fd6d0490fe68b792df5ba58356da60ced53750d5cda79915572ad"
+  },
+  {
+    "file": "evidence/run/frozen_splits.csv.gz",
+    "bytes": 39582889,
+    "sha256": "e5e893bb2b3a7eddbf63c66dd2b63c6d7ff771ac6873e8944c46a39fc8488fff"
+  },
+  {
+    "file": "evidence/run/measured_costs.csv",
+    "bytes": 659,
+    "sha256": "ba3a53e7d7bef206fab8f3ed56eecc7114fa730ecf7b49e69a8a5f0276fe5e16"
+  },
+  {
+    "file": "evidence/run/pixel_attack_exclusions.csv",
+    "bytes": 121,
+    "sha256": "1d8cdbaef46ab64f769b6c524fd478cc9e390e017f83e3b5cbd6ecf9b1810d26"
+  },
+  {
+    "file": "evidence/run/pixel_attack_results.csv",
+    "bytes": 88994,
+    "sha256": "e71abffaf789f0e79bcae8a562eaea982a1fb5f1b17467f0ed638c586aaa60ee"
+  },
+  {
+    "file": "evidence/run/pixel_attack_summary.csv",
+    "bytes": 311,
+    "sha256": "b81422997cd310dde48825fd7cf36c93e375e802dbce3c72d5a2adcd9a64f2b6"
+  },
+  {
+    "file": "evidence/run/protocol.json",
+    "bytes": 1704,
+    "sha256": "2e364cff79d43e9addc2692553c95d0552810fb1510540dfe05b9743b9800c30"
+  },
+  {
+    "file": "evidence/run/representation_attack_results.csv",
+    "bytes": 36116,
+    "sha256": "f73c3d86491f35f0fa7c9694d0801b9bc8361b04c3f8231082ad16eccc730b9b"
+  },
+  {
+    "file": "evidence/run/representation_attack_summary.csv",
+    "bytes": 108,
+    "sha256": "962b8dd6869aef00d2cbe2fafe371f3ea46ed5ca3fa72476aa1e43ccf34812c7"
+  },
+  {
+    "file": "evidence/run/run_settings.json",
+    "bytes": 1622,
+    "sha256": "e6c159bc5c2601da67506fa8ebfd99b84d4848ece5b59a1990252a48200a4533"
+  },
+  {
+    "file": "evidence/run/transformation_results.csv",
+    "bytes": 506610,
+    "sha256": "c471673a06253e1c7f43338c53d0f27d82975beb85b5bbc966d199ae010eed84"
+  },
+  {
+    "file": "models/README.md",
+    "bytes": 1245,
+    "sha256": "1332af94c69b568b325967b495387bbb7fe4c98fa1b0c4ba9659b4c7da66f0d0"
+  },
+  {
+    "file": "models/quishing_cic/finalists.json",
+    "bytes": 973,
+    "sha256": "dc7a0cdabe4594093352d95f66186d84422fdbfd42f15fe7583db675f342a6af"
+  },
+  {
+    "file": "models/quishing_cic/normalized_character_lr.joblib",
+    "bytes": 3813616,
+    "sha256": "85fd958105f0f97137616c495770ab48eff72043c82c87077bec7a4844150877"
+  },
+  {
+    "file": "models/quishing_cic/predict.py",
+    "bytes": 7421,
+    "sha256": "670e738c548243cd803d5aff72064eb898fcfbf8d80a148a52fd6b2bc3b821d8"
+  },
+  {
+    "file": "models/quishing_cic/protocol.json",
+    "bytes": 1704,
+    "sha256": "2e364cff79d43e9addc2692553c95d0552810fb1510540dfe05b9743b9800c30"
+  },
+  {
+    "file": "models/quishing_cic/requirements.txt",
+    "bytes": 124,
+    "sha256": "82634687ff34e0be37e228c05a42ae4eafde6a2a2dc4aa1dc4f8154e26477b35"
+  },
+  {
+    "file": "models/quishing_cic/resnet18_small_stem_seed42.pt",
+    "bytes": 44756120,
+    "sha256": "34cd32b724215b5052140a7910e8a84e3d313d902f4b6493e2b20f1c902fe1e1"
+  },
+  {
+    "file": "requirements-bootstrap.in",
+    "bytes": 350,
+    "sha256": "7498a7a0de0c94ec526d58f6e6e3bf3fb91ae443b5f687b497a2a8af3fd7958c"
+  },
+  {
+    "file": "scripts/verify_publication.py",
+    "bytes": 838,
+    "sha256": "e2c67cfbc3da76a132e567b18ff6650a9c55c35cce15b44ac7dd94e9775f95b9"
+  }
+]

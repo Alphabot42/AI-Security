@@ -1,0 +1,91 @@
+{
+  "ledger_matched_files": [
+    "TEST_OPENED.json",
+    "measured_costs.csv",
+    "transformation_results.csv",
+    "run_settings.json",
+    "finalists.json",
+    "representation_attack_results.csv",
+    "protocol.json",
+    "budgeted_fitting_membership.csv",
+    "environment.json",
+    "calibration_results.csv",
+    "pixel_attack_results.csv",
+    "frozen_splits.csv",
+    "final_test_results.csv",
+    "export/requirements.txt",
+    "export/resnet18_small_stem_seed42.pt",
+    "export/finalists.json",
+    "export/normalized_character_lr.joblib",
+    "export/predict.py",
+    "export/protocol.json"
+  ],
+  "ledger_total_files": 2543,
+  "exported_checkpoints_matched": [
+    "normalized_character_lr",
+    "resnet18_small_stem_seed42"
+  ],
+  "thresholds_equal": true,
+  "split_protocol_test_opening_hashes_match": true,
+  "scope": "Received subset of original run; missing ledger files were not reverified.",
+  "verified_utc_date": "2026-12-01",
+  "archive_sha256": "ffc9fd747d62124fbe86bbf6bbe437712d388748fd4e5a498b2454b4ad0e0c74",
+  "source_run": "v2_01_e346878e6cf82e47",
+  "compressed_inputs": [
+    {
+      "file": "frozen_splits.csv.gz",
+      "uncompressed_sha256": "9f69146ba1eae4ad236072b05a4bef854468d5392f4a5dc21df87b853647bd1a",
+      "uncompressed_bytes": 84462736
+    },
+    {
+      "file": "budgeted_fitting_membership.csv.gz",
+      "uncompressed_sha256": "162f72d1f0c57cdedcd49e52ed5e1a30c0da9b279264cd091732cbd707bb8936",
+      "uncompressed_bytes": 6500010
+    }
+  ],
+  "derived_attack_tables": [
+    {
+      "file": "representation_attack_results.csv",
+      "source_sha256": "645346b683ce8699691c2cbd517b7c1bcf98048043af8fe9c29557405b7499b1",
+      "publication_sha256": "f73c3d86491f35f0fa7c9694d0801b9bc8361b04c3f8231082ad16eccc730b9b",
+      "change": "Raw payload columns omitted; IDs, scores, budgets and outcomes retained."
+    },
+    {
+      "file": "pixel_attack_results.csv",
+      "source_sha256": "b1604fdabf1b893a007ff16a06cba792ea622e3f65c020963561d9bd8c3a634a",
+      "publication_sha256": "e71abffaf789f0e79bcae8a562eaea982a1fb5f1b17467f0ed638c586aaa60ee",
+      "change": "Raw payload columns omitted; IDs, scores, budgets and outcomes retained."
+    },
+    {
+      "file": "transformation_results.csv",
+      "source_sha256": "df82c10d0e343c7ac87587ea2ddfabd3f1f6aea1e5480b6177d5f674cdde8617",
+      "publication_sha256": "c471673a06253e1c7f43338c53d0f27d82975beb85b5bbc966d199ae010eed84",
+      "change": "Raw payload columns omitted; IDs, scores, budgets and outcomes retained."
+    }
+  ],
+  "membership_checks": {
+    "sample_ids_unique": true,
+    "no_connected_group_crosses_partitions": true,
+    "fitting_cap": 100000,
+    "budget_membership_is_fitting_only": true,
+    "test_labels": {
+      "0": 46123,
+      "1": 75365
+    }
+  },
+  "export_loading_checks": {
+    "URL": "passed, separate process, example.org synthetic input",
+    "image": "passed, separate process, synthetic white image",
+    "python": "3.12",
+    "torch": "2.5.1+cpu",
+    "torchvision": "0.20.1+cpu",
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "Pillow": "12.2.0",
+    "scope": "Loading and inference only; not full test replay, camera evaluation or GPU equivalence."
+  },
+  "training_rerun": false,
+  "performance_replayed": false
+}

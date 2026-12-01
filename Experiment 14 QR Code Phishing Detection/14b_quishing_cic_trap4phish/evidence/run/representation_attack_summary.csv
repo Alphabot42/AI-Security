@@ -1,0 +1,2 @@
+model,sources,text_evasions,valid_stored_evasions,maximum_score_queries
+normalized_character_lr,200,0,0,200

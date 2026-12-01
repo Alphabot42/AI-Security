@@ -1,0 +1,16 @@
+[
+  {
+    "file": "final_test_display.csv",
+    "code_cell": 24,
+    "output_index": 1,
+    "rows": 6,
+    "precision": "Rounded notebook display; not original CSV or inference threshold source."
+  },
+  {
+    "file": "final_comparison_display.csv",
+    "code_cell": 26,
+    "output_index": 2,
+    "rows": 2,
+    "precision": "Rounded notebook display; not original CSV or inference threshold source."
+  }
+]

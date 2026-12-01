@@ -1,0 +1,51 @@
+{
+  "run_signature": "e346878e6cf82e4771ea54deb502aefb05c24dbdd3639e0586401c1a73128d2e",
+  "seed": 42,
+  "training_seeds": [
+    42,
+    142,
+    242
+  ],
+  "split_sha256": "9f69146ba1eae4ad236072b05a4bef854468d5392f4a5dc21df87b853647bd1a",
+  "source_manifest_sha256": "38e993c0bad8ce9752fcbe23ff7c2e8d8ba48a9f8b6da07a13bf845af1100c58",
+  "training_cap": 100000,
+  "learning_curve_sizes": [
+    10000,
+    50000,
+    100000
+  ],
+  "partition_targets_by_group": {
+    "fitting": 0.6,
+    "selection": 0.15,
+    "calibration": 0.1,
+    "test": 0.15
+  },
+  "selection": "Select one URL and one image finalist on selection recall at 5% diagnostic FPR; then AP; then name for ties.",
+  "calibration": {
+    "URL_targets": [
+      0.01,
+      0.05
+    ],
+    "domain_average_target": 0.02
+  },
+  "grouping": "Private-PSL domain plus normalized URL, file/pixel hashes and identical dHash candidates; whole connected groups remain together.",
+  "cohort": "same verified URL-image records for both modalities; unresolved decodes and CSV mismatches quarantined",
+  "previous_study_inventory_supplied": false,
+  "previous_study_independence": "not assessed",
+  "image_preprocessing": "full grayscale, nearest-neighbor resize to 69x69; original pixels for source decoding",
+  "attacks": {
+    "max_sources_per_model": 200,
+    "query_budget": 200,
+    "pgd_steps": 40,
+    "pgd_restarts": 3,
+    "epsilons": [
+      0.025,
+      0.05,
+      0.1,
+      0.2
+    ]
+  },
+  "test_policy": "Test once after finalists and calibration thresholds freeze; later runs reload verified results.",
+  "labels": "dataset folder labels; not independently verified maliciousness",
+  "created_utc": "2026-11-27T22:19:28.432516+00:00"
+}

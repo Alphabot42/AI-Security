@@ -1,0 +1,29 @@
+{
+  "models": {
+    "normalized_character_lr": {
+      "kind": "URL",
+      "path": "/mnt/nvme/experiments/AI-Security/Experiment 14 QR Code Phishing Detection/outputs/v2_cic_trap4phish/reproducible/v2_01_e346878e6cf82e47/models/normalized_character_lr.joblib",
+      "sha256": "85fd958105f0f97137616c495770ab48eff72043c82c87077bec7a4844150877"
+    },
+    "resnet18_small_stem_seed42": {
+      "kind": "image",
+      "path": "/mnt/nvme/experiments/AI-Security/Experiment 14 QR Code Phishing Detection/outputs/v2_cic_trap4phish/reproducible/v2_01_e346878e6cf82e47/models/resnet18_small_stem_seed42.pt",
+      "sha256": "34cd32b724215b5052140a7910e8a84e3d313d902f4b6493e2b20f1c902fe1e1"
+    }
+  },
+  "thresholds": {
+    "normalized_character_lr": {
+      "URL_1pct": 0.883947675733877,
+      "URL_5pct": 0.46346590892436573,
+      "domain_2pct": 0.8492283327284448
+    },
+    "resnet18_small_stem_seed42": {
+      "URL_1pct": 0.9693165421485901,
+      "URL_5pct": 0.8161035180091858,
+      "domain_2pct": 0.9394927620887756
+    }
+  },
+  "protocol_sha256": "2e364cff79d43e9addc2692553c95d0552810fb1510540dfe05b9743b9800c30",
+  "split_sha256": "9f69146ba1eae4ad236072b05a4bef854468d5392f4a5dc21df87b853647bd1a",
+  "created_utc": "2026-11-28T03:28:46.942051+00:00"
+}
