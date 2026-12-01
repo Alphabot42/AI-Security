@@ -1,0 +1,27 @@
+{
+  "source_commit": "6fbfe7c0ca0d180a8a61aea93da49b906307f1a4",
+  "preparation_date": "2026-12-01",
+  "new_training": false,
+  "inputs": [
+    {
+      "path": "14c_quishing_transfer_and_bert/evidence/run/final_test_results.csv",
+      "git_blob_sha": "46d7bcfdf8726262337f5acbf6015b7235325ba3"
+    },
+    {
+      "path": "14c_quishing_transfer_and_bert/evidence/run/pixel_attack_summary.csv",
+      "git_blob_sha": "a98b3ea0b51dc6bc62c30764dd677665c1aedc5e"
+    }
+  ],
+  "selection": {
+    "newly_fitted": "URL_5pct",
+    "frozen_v1": "V1_exact_exported",
+    "test_records": 114305,
+    "malicious": 71686,
+    "benign": 42619,
+    "attack_examined": 200,
+    "attack_adapter_failures": 6,
+    "attack_initial_misses": 71,
+    "attack_eligible": 123
+  },
+  "scope": "Overview figures derived from recorded aggregate evidence; no new model-performance evaluation."
+}
