@@ -1,0 +1,7 @@
+{
+  "source": "/mnt/nvme/experiments/AI-Security/Experiment 14 QR Code Phishing Detection/outputs/v2_cic_trap4phish/reproducible/v2_01_e346878e6cf82e47",
+  "finalists_sha256": "ed49f6567f3fd6d0490fe68b792df5ba58356da60ced53750d5cda79915572ad",
+  "split_sha256": "9f69146ba1eae4ad236072b05a4bef854468d5392f4a5dc21df87b853647bd1a",
+  "status": "exploratory_extension_after_notebook05_test_inspection",
+  "note": "Frozen historical models and cutoffs, evaluated on exactly the 06 test subset."
+}

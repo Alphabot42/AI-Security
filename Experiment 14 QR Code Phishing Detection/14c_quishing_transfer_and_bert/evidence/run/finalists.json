@@ -1,0 +1,52 @@
+{
+  "models": {
+    "v1_R2_refit": {
+      "kind": "URL",
+      "path": "/mnt/nvme/experiments/AI-Security/Experiment 14 QR Code Phishing Detection/outputs/quishing06_v1_transfer_bert/06_01_516e05852bc713c7/models/v1_R2_refit.joblib",
+      "sha256": "45a0d4aeca96840ecca2e274022b79c9460bbc8c5b7cf330f8abedeb1811dd21"
+    },
+    "resnet18_small_stem_seed242": {
+      "kind": "image",
+      "path": "/mnt/nvme/experiments/AI-Security/Experiment 14 QR Code Phishing Detection/outputs/quishing06_v1_transfer_bert/06_01_516e05852bc713c7/models/resnet18_small_stem_seed242.pt",
+      "sha256": "475479c135771e4858175d30f5ec17d2f6e4cc78b3696bad84b8bec4e253e647"
+    },
+    "bert_tiny_seed42": {
+      "kind": "transformer_URL",
+      "path": "/mnt/nvme/experiments/AI-Security/Experiment 14 QR Code Phishing Detection/outputs/quishing06_v1_transfer_bert/06_01_516e05852bc713c7/models/bert_tiny_seed42.pt",
+      "sha256": "9378cdad8e06797ebed265ca69e9598828351bc070e74374c8e68831ba260995",
+      "revision": "30b0a37ccaaa32f332884b96992754e246e48c5f",
+      "checkpoint": "google/bert_uncased_L-2_H-128_A-2",
+      "max_length": 256
+    },
+    "normalized_character_lr": {
+      "kind": "URL",
+      "path": "/mnt/nvme/experiments/AI-Security/Experiment 14 QR Code Phishing Detection/outputs/quishing06_v1_transfer_bert/06_01_516e05852bc713c7/models/normalized_character_lr.joblib",
+      "sha256": "7267dcf36c255ed7e8e374178eaad492cfc53a7e56ed3b05a68cbf935580c91e"
+    }
+  },
+  "thresholds": {
+    "v1_R2_refit": {
+      "URL_1pct": 0.9026746376750955,
+      "URL_5pct": 0.38287677343934784,
+      "domain_2pct": 0.8386164684725289
+    },
+    "resnet18_small_stem_seed242": {
+      "URL_1pct": 0.9866024255752563,
+      "URL_5pct": 0.8895673751831055,
+      "domain_2pct": 0.9773987531661987
+    },
+    "bert_tiny_seed42": {
+      "URL_1pct": 0.9931297898292542,
+      "URL_5pct": 0.13371892273426056,
+      "domain_2pct": 0.9847736358642578
+    },
+    "normalized_character_lr": {
+      "URL_1pct": 0.8881332547054465,
+      "URL_5pct": 0.45929592419917525,
+      "domain_2pct": 0.8520091729398219
+    }
+  },
+  "protocol_sha256": "b7ce90af78c5b4366c476667b7508e3dd702385db61a64b5b56765f613e8b697",
+  "split_sha256": "8ac78f6af40c5dcd7b0c7294e57684ffc74f1071b73ac89ce349c29ae9231423",
+  "created_utc": "2026-11-30T14:13:13.845457+00:00"
+}

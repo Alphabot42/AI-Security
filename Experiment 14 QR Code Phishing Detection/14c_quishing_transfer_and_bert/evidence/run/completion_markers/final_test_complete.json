@@ -1,0 +1,15 @@
+{
+  "run_signature": "516e05852bc713c79685210069e484f426f85e408957991f5e2080049af7b382",
+  "artifacts": {
+    "final_test_results.csv": "6a693b00a0ed0de989147850d4785e4ab0e6aaa760881ffd63ed167051d43ef2",
+    "TEST_OPENED.json": "87466e893bddcd1dd78cc21d940e23e2cbb99407420137c071a2e4009a5c351a",
+    "finalists.json": "0b985a435711b8904442eb3c1cf9a3ba1c5350d3ad25afddd69e0f772e37a9b9",
+    "calibration_results.csv": "346247e0f0e84cc8904ff297d67e443e9d5972fa68ba0d9b8c2954ad419a0235",
+    "bert_tiny_seed42_paired_test_predictions.csv": "63d8383db81fbf628c9b00cfc2d5c4655291afa875b1090acde7596e8c8d432f",
+    "resnet18_small_stem_seed242_paired_test_predictions.csv": "88bb817f95a74e9986b832714a2568091d6d49bf7d6051043547687e2df10c74",
+    "V1_R2_frozen_external_test_predictions.csv": "32b6d6f544005052d29026d4d08dd031fbab0f0044322bb5ef4245f8c21c3d00",
+    "normalized_character_lr_paired_test_predictions.csv": "cbfee427089991c376f3416eda00012753467fb1c3990205e71f183b576f1f61",
+    "v1_R2_refit_paired_test_predictions.csv": "7c2dd5908dd9c8e0fcb4b24358e28ed50b42646cdf09ad3ae49f8a85b0a49bd6"
+  },
+  "completed_utc": "2026-11-30T16:52:42.629571+00:00"
+}

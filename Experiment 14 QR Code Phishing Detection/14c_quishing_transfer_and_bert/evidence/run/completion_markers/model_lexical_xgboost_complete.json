@@ -1,0 +1,8 @@
+{
+  "run_signature": "516e05852bc713c79685210069e484f426f85e408957991f5e2080049af7b382",
+  "artifacts": {
+    "models/lexical_xgboost.joblib": "0dbddab72f9ef820d3eec1165324a604103e09fd79c9d0111804953cde3732a4",
+    "lexical_xgboost_cost.json": "c07d8f255abf0bd1cd24b278f85fb0895706ee023c81fb915651dc915ed7673f"
+  },
+  "completed_utc": "2026-11-29T19:01:12.263124+00:00"
+}

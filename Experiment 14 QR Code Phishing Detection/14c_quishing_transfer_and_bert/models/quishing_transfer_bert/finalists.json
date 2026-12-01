@@ -1,0 +1,69 @@
+{
+  "models": {
+    "v1_R2_refit": {
+      "kind": "URL",
+      "path": "v1_R2_refit.joblib",
+      "sha256": "45a0d4aeca96840ecca2e274022b79c9460bbc8c5b7cf330f8abedeb1811dd21"
+    },
+    "resnet18_small_stem_seed242": {
+      "kind": "image",
+      "path": "resnet18_small_stem_seed242.pt",
+      "sha256": "475479c135771e4858175d30f5ec17d2f6e4cc78b3696bad84b8bec4e253e647"
+    },
+    "bert_tiny_seed42": {
+      "kind": "transformer_URL",
+      "path": "bert_tiny_seed42.pt",
+      "sha256": "9378cdad8e06797ebed265ca69e9598828351bc070e74374c8e68831ba260995",
+      "revision": "30b0a37ccaaa32f332884b96992754e246e48c5f",
+      "checkpoint": "google/bert_uncased_L-2_H-128_A-2",
+      "max_length": 256,
+      "hf_directory": "bert_tiny_seed42",
+      "hf_sha256": {
+        "tokenizer.json": "851ca67100d372ca3ae031a6abd168f53489eebfd7d89523f35c5c9b4d372c3c",
+        "model.safetensors": "e6bed4b0566904bacad885773e20179ac5e0df871c1127cf35af2988b6053fa6",
+        "tokenizer_config.json": "86edfbd1d109094d4ea6a04c83822681bd05e495ced8de2cbcd6fea518da3440",
+        "config.json": "f91a937c4c2f6ac9d5257a0af36be4395295de402bd067d1fbdd878b9bb0ae5b"
+      }
+    },
+    "normalized_character_lr": {
+      "kind": "URL",
+      "path": "normalized_character_lr.joblib",
+      "sha256": "7267dcf36c255ed7e8e374178eaad492cfc53a7e56ed3b05a68cbf935580c91e"
+    },
+    "V1_R2_frozen_external": {
+      "kind": "URL",
+      "path": "v1_frozen/model_seed_42.joblib",
+      "sha256": "96e14b9e45fbb30207e94cf7242f856dc12d092cb8c459023bd2cb040b234175",
+      "default_operating_point": "V1_exact_exported"
+    }
+  },
+  "thresholds": {
+    "v1_R2_refit": {
+      "URL_1pct": 0.9026746376750955,
+      "URL_5pct": 0.38287677343934784,
+      "domain_2pct": 0.8386164684725289
+    },
+    "resnet18_small_stem_seed242": {
+      "URL_1pct": 0.9866024255752563,
+      "URL_5pct": 0.8895673751831055,
+      "domain_2pct": 0.9773987531661987
+    },
+    "bert_tiny_seed42": {
+      "URL_1pct": 0.9931297898292542,
+      "URL_5pct": 0.13371892273426056,
+      "domain_2pct": 0.9847736358642578
+    },
+    "normalized_character_lr": {
+      "URL_1pct": 0.8881332547054465,
+      "URL_5pct": 0.45929592419917525,
+      "domain_2pct": 0.8520091729398219
+    },
+    "V1_R2_frozen_external": {
+      "V1_exact_exported": 0.533642223647152
+    }
+  },
+  "protocol_sha256": "b7ce90af78c5b4366c476667b7508e3dd702385db61a64b5b56765f613e8b697",
+  "split_sha256": "8ac78f6af40c5dcd7b0c7294e57684ffc74f1071b73ac89ce349c29ae9231423",
+  "created_utc": "2026-11-30T14:13:13.845457+00:00",
+  "evaluation_status": "exploratory_extension_after_notebook05_test_inspection"
+}

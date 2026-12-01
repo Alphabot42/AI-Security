@@ -1,0 +1,15 @@
+{
+  "rows": 9785,
+  "expected_ids": 9785,
+  "validated_all_available_reference_hashes": true,
+  "public_reference_hash_rows": 7828,
+  "validated_hash_rows": 7829,
+  "v1_commit": "46e8b4fa642dd0ffa2331e2325fc5530eb3f697f",
+  "source": "/mnt/nvme/experiments/AI-Security/Experiment 14 QR Code Phishing Detection/outputs/url_baselines/v1_complete_payload_inventory.csv",
+  "inventory_sha256": "e170a3f98e6c8d76a0008c0f15f50ec06d47b1a303ffec03a31256074bc1e3ea",
+  "scope": "all published V1 fitting, calibration and previously exposed test IDs",
+  "image_hashes_available": false,
+  "explicit_QR_only_recovery_ids": [
+    5837
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "patch_id": "ee2046fd3634b470b640b20183208e3fb979be13578f636f3c837a9b75396c8e",
+  "registry_device": "cpu",
+  "active_cuda_models": 1,
+  "image_logical_batch": 64,
+  "image_initial_microbatch": 16,
+  "bert_logical_batch": 16,
+  "bert_initial_microbatch": 4,
+  "initial_inference_microbatch": 8,
+  "optimizer_updates": "one per original logical batch; mean gradients weighted by microbatch size",
+  "oom_retry": "restart whole unfinished operation; halve microbatch; CPU fallback after CUDA failure at one example",
+  "cpu_fallback_enabled": true,
+  "cache_policy": "preserve base run signature and completed checkpoints; execution changes recorded separately",
+  "numerical_note": "device, floating-point accumulation and BERT dropout RNG ordering may differ; no bitwise-equivalence claim",
+  "initial_device": "cuda"
+}

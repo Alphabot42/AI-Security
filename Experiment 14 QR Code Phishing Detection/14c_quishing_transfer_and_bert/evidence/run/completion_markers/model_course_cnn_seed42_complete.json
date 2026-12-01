@@ -1,0 +1,9 @@
+{
+  "run_signature": "516e05852bc713c79685210069e484f426f85e408957991f5e2080049af7b382",
+  "artifacts": {
+    "models/course_cnn_seed42.pt": "48d4608f66777429a682951c6f656dca55df1c0e93ba90b4c9031f4881ac3e54",
+    "course_cnn_seed42_history.csv": "c9dd8a3a8c1729c30580e156c3d9ddcac4ff4038fa995f19bffabdb9d862cd4c",
+    "course_cnn_seed42_cost.json": "ae5d5858927b956fc11ef15d1311ed843912ef88f5b8cbf52d31724c0b71d051"
+  },
+  "completed_utc": "2026-11-29T19:32:38.692472+00:00"
+}

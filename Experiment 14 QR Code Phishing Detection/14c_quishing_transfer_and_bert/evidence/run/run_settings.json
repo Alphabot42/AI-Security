@@ -1,0 +1,98 @@
+{
+  "EXPERIMENT_REVISION": "06_01",
+  "SEED": 42,
+  "MODEL_SEEDS": [
+    42,
+    142,
+    242
+  ],
+  "MAX_TRAIN_ROWS": 100000,
+  "IMAGE_MODELS": [
+    "course_cnn",
+    "resnet18_small_stem"
+  ],
+  "MAX_EPOCHS": 20,
+  "EARLY_STOPPING": 5,
+  "BATCH_SIZE": 64,
+  "ATTACK_MAX_SOURCES": 200,
+  "QUERY_BUDGET": 200,
+  "PGD_STEPS": 40,
+  "PGD_RESTARTS": 3,
+  "PGD_EPSILONS": [
+    0.025,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "BOOTSTRAP_DRAWS": 2000,
+  "LEARNING_CURVE_SIZES": [
+    10000,
+    50000,
+    100000
+  ],
+  "RUN_MODELS": true,
+  "RUN_DEEP_MODELS": true,
+  "RUN_PRETRAINED_URL": true,
+  "RUN_ATTACKS": true,
+  "RUN_FINAL_TEST": true,
+  "BERT_CHECKPOINT": "google/bert_uncased_L-2_H-128_A-2",
+  "BERT_REVISION": "30b0a37ccaaa32f332884b96992754e246e48c5f",
+  "code_sha256": "a76d3d6227e2b7dbee37b09923d396364587612e489d9f0d0e925531a03df66f",
+  "archives": [
+    {
+      "archive": "QR_All_Malicious.zip",
+      "bytes": 365738007,
+      "sha256": "f55d546f5699489afcd9ad7dbcb3a91b36f70bf76fb6c33fb9a4b96bb52b528f"
+    },
+    {
+      "archive": "QR_All_benign.zip",
+      "bytes": 640341867,
+      "sha256": "4f4db8ec943448e64c96f3d31eaf056741f536ceea005b7c29fb46096456e6f5"
+    }
+  ],
+  "mapping_sha256": "0991d84dbcffa146b5f1082b5946c771984ee6274d4e577356b678b74f0d8a12",
+  "versions": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "scikit-learn": "1.8.0",
+    "Pillow": "12.2.0",
+    "zxing-cpp": "3.1.1",
+    "tldextract": "5.4.0",
+    "torch": "2.5.1+cu121",
+    "xgboost": "3.2.0",
+    "opencv": "4.13.0",
+    "torchvision": "0.20.1+cu121",
+    "transformers": "5.15.0",
+    "huggingface-hub": "1.19.0"
+  },
+  "python": "3.11.15",
+  "v1_inventory_sha256": "e170a3f98e6c8d76a0008c0f15f50ec06d47b1a303ffec03a31256074bc1e3ea",
+  "v1_model_sha256": "96e14b9e45fbb30207e94cf7242f856dc12d092cb8c459023bd2cb040b234175",
+  "v1_threshold": 0.533642223647152,
+  "v1_commit": "46e8b4fa642dd0ffa2331e2325fc5530eb3f697f",
+  "v1_seed": 42,
+  "v1_asset_sha256": {
+    "models/quishing_v1/config.json": "66dd5a6bda0214c9e0c7b7994b5c7b0543e3d984c9c5785c885b9c700cd51295",
+    "models/quishing_v1/model_seed_42.joblib": "96e14b9e45fbb30207e94cf7242f856dc12d092cb8c459023bd2cb040b234175",
+    "models/quishing_v1/quishing_features.py": "cbe980bc17a9b58c3991ca060a760e8365d9f307762c4e12de13369a2fd2d565",
+    "models/quishing_v1/quishing_pipeline.py": "beb7e7ebe9f2ec7f9bb7044fecf7b6fe3b5a4b1259a84f2589bde0ea12eec182",
+    "models/quishing_v1/qr_decoder.py": "e4f586bfcf7c5271c79ff9f1e055a6c8a4e74e8bbd7a66978d7f29910180fe42",
+    "models/quishing_v1/verification/research/subset_membership.csv": "50459b7319dd80d0e7fb48296ec4931346e02ad9057bcbc93ad8e3950990ca5e",
+    "models/quishing_v1/verification/plan.json": "614c08554377b7833ac5122f970c765f40575984265dbeb2efde75a6eecc9125",
+    "data/qr_splits_seed42.csv": "ea3b26e567ec937ca7c611c64f0ae0e74ed58db85bab98af66b1844f1fe1e803"
+  },
+  "bert_asset_sha256": {
+    "config.json": "508e1f01aae55d73355cbdd82609be2f43ba5a0d3428837adbe56cf8391f8b39",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "model.safetensors": "7fb69ad9f6866d8983183c930e33828f326470bf6ad8bbb2ad4ed957a92e9414"
+  },
+  "bert_training": {
+    "max_length": 256,
+    "batch_size": 16,
+    "max_epochs": 4,
+    "patience": 2,
+    "learning_rate": 3e-05
+  },
+  "previous05_split_sha256": "9f69146ba1eae4ad236072b05a4bef854468d5392f4a5dc21df87b853647bd1a",
+  "evaluation_status": "exploratory_extension_after_notebook05_test_inspection"
+}

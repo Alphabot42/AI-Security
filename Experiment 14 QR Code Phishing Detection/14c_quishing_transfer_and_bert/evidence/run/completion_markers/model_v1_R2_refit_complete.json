@@ -1,0 +1,8 @@
+{
+  "run_signature": "516e05852bc713c79685210069e484f426f85e408957991f5e2080049af7b382",
+  "artifacts": {
+    "models/v1_R2_refit.joblib": "45a0d4aeca96840ecca2e274022b79c9460bbc8c5b7cf330f8abedeb1811dd21",
+    "v1_R2_refit_cost.json": "6fa763c09b9a4e3ed445a7c2d3a79351f4167d22cab2e9368ab25e55d60639f2"
+  },
+  "completed_utc": "2026-11-29T19:00:45.719202+00:00"
+}

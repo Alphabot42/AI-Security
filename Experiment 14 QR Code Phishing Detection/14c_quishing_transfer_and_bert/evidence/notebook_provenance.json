@@ -1,0 +1,17 @@
+{
+  "source_name": "06_quishing_cic_trap4phish_v1_transfer_bert(2).ipynb",
+  "source_sha256": "5f985a35e1960ef12deb2dd07d035a74898fa9ebaefe3d53af3f2c3ca9af42ca",
+  "publication_sha256": "368416220653b066bbd6050357c7937f61cb0229b28f0accace71ac948f0f0f9",
+  "code_cells": 31,
+  "executed_code_cells": 31,
+  "recorded_error_outputs": 0,
+  "code_source_unchanged": true,
+  "original_security_takeaways_preserved": true,
+  "changes": [
+    "Publication layout note added.",
+    "Lab root generalized in textual outputs.",
+    "Notebook 05 Markdown reference points to the sibling published study."
+  ],
+  "training_rerun": false,
+  "full_test_replayed": false
+}

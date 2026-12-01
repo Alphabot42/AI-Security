@@ -1,0 +1,11 @@
+{
+  "run_signature": "516e05852bc713c79685210069e484f426f85e408957991f5e2080049af7b382",
+  "artifacts": {
+    "audited_manifest.csv": "4ddb62224b8f84b66c1cbf9cc890ce692a51a048b8ecd235b08325653158fb91",
+    "frozen_splits.csv": "8ac78f6af40c5dcd7b0c7294e57684ffc74f1071b73ac89ce349c29ae9231423",
+    "protocol.json": "b7ce90af78c5b4366c476667b7508e3dd702385db61a64b5b56765f613e8b697",
+    "quarantine_diagnostics.csv": "2f33ba0126fc2d8b05da4a6bccf1314374456ae742af372d21f1ee22c929203f",
+    "near_duplicate_candidates.csv": "edbf9b8213ef217ef024940c45b4e073a23d267d7c5c3135b07cb643f5ee2ad0"
+  },
+  "completed_utc": "2026-11-29T18:57:31.318275+00:00"
+}

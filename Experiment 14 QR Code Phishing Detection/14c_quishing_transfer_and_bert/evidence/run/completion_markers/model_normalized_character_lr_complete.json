@@ -1,0 +1,8 @@
+{
+  "run_signature": "516e05852bc713c79685210069e484f426f85e408957991f5e2080049af7b382",
+  "artifacts": {
+    "models/normalized_character_lr.joblib": "7267dcf36c255ed7e8e374178eaad492cfc53a7e56ed3b05a68cbf935580c91e",
+    "normalized_character_lr_cost.json": "59400ff5ca7c14d0adf70af7b1ce36c55a92d904eb736033dc7760909ef2aba5"
+  },
+  "completed_utc": "2026-11-29T18:58:13.976808+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "python": "3.11.15 (main, Mar 11 2026, 17:20:07) [GCC 14.3.0]",
+  "platform": "Linux-6.12.74+deb13+1-amd64-x86_64-with-glibc2.41",
+  "packages": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "scikit-learn": "1.8.0",
+    "Pillow": "12.2.0",
+    "zxing-cpp": "3.1.1",
+    "tldextract": "5.4.0",
+    "torch": "2.5.1+cu121",
+    "xgboost": "3.2.0",
+    "opencv": "4.13.0",
+    "torchvision": "0.20.1+cu121",
+    "transformers": "5.15.0",
+    "huggingface-hub": "1.19.0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "run_signature": "516e05852bc713c79685210069e484f426f85e408957991f5e2080049af7b382",
+  "artifacts": {
+    "image_audit.csv": "d39b0635dc72a12d4980f0c9567232a5e89edacaa63b40de0b7572895c753812",
+    "image_inventory_signature.json": "1e5b2b8f588e9133f15ac9f3f6ce06ddbad2830313679697ed7b136589382ba2"
+  },
+  "completed_utc": "2026-11-29T18:55:53.983944+00:00"
+}

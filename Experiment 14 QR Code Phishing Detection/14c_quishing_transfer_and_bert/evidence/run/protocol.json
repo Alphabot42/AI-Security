@@ -1,0 +1,72 @@
+{
+  "run_signature": "516e05852bc713c79685210069e484f426f85e408957991f5e2080049af7b382",
+  "seed": 42,
+  "training_seeds": [
+    42,
+    142,
+    242
+  ],
+  "split_sha256": "8ac78f6af40c5dcd7b0c7294e57684ffc74f1071b73ac89ce349c29ae9231423",
+  "source_manifest_sha256": "4ddb62224b8f84b66c1cbf9cc890ce692a51a048b8ecd235b08325653158fb91",
+  "training_cap": 100000,
+  "learning_curve_sizes": [
+    10000,
+    50000,
+    100000
+  ],
+  "partition_targets_by_group": {
+    "fitting": 0.6,
+    "selection": 0.15,
+    "calibration": 0.1,
+    "test": 0.15
+  },
+  "selection": "Select one traditional URL, one BERT and one image finalist; retain normalized LR reference on selection recall at 5% diagnostic FPR; then AP; then name for ties.",
+  "calibration": {
+    "URL_targets": [
+      0.01,
+      0.05
+    ],
+    "domain_average_target": 0.02
+  },
+  "grouping": "Private-PSL domain plus normalized URL, file/pixel hashes and identical dHash candidates; whole connected groups remain together.",
+  "cohort": "same verified URL-image records for both modalities; unresolved decodes and CSV mismatches quarantined",
+  "previous_study_inventory_supplied": true,
+  "previous_study_independence": "conditional on completeness of supplied inventory",
+  "image_preprocessing": "full grayscale, nearest-neighbor resize to 69x69; original pixels for source decoding",
+  "attacks": {
+    "max_sources_per_model": 200,
+    "query_budget": 200,
+    "pgd_steps": 40,
+    "pgd_restarts": 3,
+    "epsilons": [
+      0.025,
+      0.05,
+      0.1,
+      0.2
+    ]
+  },
+  "test_policy": "Exploratory extension; score only after 06 finalists freeze; reload unchanged results on later runs.",
+  "evaluation_status": "exploratory_extension_after_notebook05_test_inspection",
+  "preserves05_splits": true,
+  "previous05_split_sha256": "9f69146ba1eae4ad236072b05a4bef854468d5392f4a5dc21df87b853647bd1a",
+  "v1_inventory_provenance": {
+    "rows": 9785,
+    "expected_ids": 9785,
+    "validated_all_available_reference_hashes": true,
+    "public_reference_hash_rows": 7828,
+    "validated_hash_rows": 7829,
+    "v1_commit": "46e8b4fa642dd0ffa2331e2325fc5530eb3f697f",
+    "source": "/mnt/nvme/experiments/AI-Security/Experiment 14 QR Code Phishing Detection/outputs/url_baselines/v1_complete_payload_inventory.csv",
+    "inventory_sha256": "e170a3f98e6c8d76a0008c0f15f50ec06d47b1a303ffec03a31256074bc1e3ea",
+    "scope": "all published V1 fitting, calibration and previously exposed test IDs",
+    "image_hashes_available": false,
+    "explicit_QR_only_recovery_ids": [
+      5837
+    ]
+  },
+  "bert_revision": "30b0a37ccaaa32f332884b96992754e246e48c5f",
+  "v1_original_threshold": 0.533642223647152,
+  "finalist_policy": "best traditional URL, best transformer URL, best image, plus normalized LR reference",
+  "labels": "dataset folder labels; not independently verified maliciousness",
+  "created_utc": "2026-11-29T18:57:28.265887+00:00"
+}

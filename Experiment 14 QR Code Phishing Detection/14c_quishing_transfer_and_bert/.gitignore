@@ -1,0 +1,14 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv*/
+/data/CIC-Trap4Phish/raw/
+/data/CIC-Trap4Phish/extracted/
+/outputs/
+/runtime/
+/models/bert_tiny/
+*.pickle
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.zip
+*.tar.gz

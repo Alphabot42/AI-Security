@@ -1,0 +1,3 @@
+model,reason,sources
+resnet18_small_stem_seed242,adapter_payload_failure,6
+resnet18_small_stem_seed242,initially_missed,71

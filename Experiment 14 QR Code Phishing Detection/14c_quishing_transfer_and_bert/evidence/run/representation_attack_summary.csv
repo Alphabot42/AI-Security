@@ -1,0 +1,4 @@
+model,sources,text_evasions,valid_stored_evasions,maximum_score_queries
+bert_tiny_seed42,200,0,0,200
+normalized_character_lr,200,0,0,200
+v1_R2_refit,200,0,0,200

@@ -1,0 +1,11 @@
+# Export inference pins, plus research tools; not a complete archived environment lock.
+# Preserve an appropriate existing torch/torchvision CUDA or CPU installation.
+-r models/quishing_transfer_bert/requirements.txt
+huggingface-hub==1.19.0
+zxing-cpp==3.1.1
+tldextract==5.4.0
+# Recorded cv2 module version: 4.13.0; exact OpenCV distribution revision was not captured here.
+opencv-python-headless
+qrcode
+matplotlib
+ipykernel

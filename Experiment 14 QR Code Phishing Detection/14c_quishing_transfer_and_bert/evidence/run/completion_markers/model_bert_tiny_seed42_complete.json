@@ -1,0 +1,9 @@
+{
+  "run_signature": "516e05852bc713c79685210069e484f426f85e408957991f5e2080049af7b382",
+  "artifacts": {
+    "models/bert_tiny_seed42.pt": "9378cdad8e06797ebed265ca69e9598828351bc070e74374c8e68831ba260995",
+    "bert_tiny_seed42_history.csv": "15733838233a3591bade216b4b89814d5552ea179e229e06e57a12dace7dc85a",
+    "bert_tiny_seed42_cost.json": "c88d6f53d9968ca92072a5e486bea02bf29a92cf372cae62e2c93b26f312fe19"
+  },
+  "completed_utc": "2026-11-30T13:11:46.913378+00:00"
+}

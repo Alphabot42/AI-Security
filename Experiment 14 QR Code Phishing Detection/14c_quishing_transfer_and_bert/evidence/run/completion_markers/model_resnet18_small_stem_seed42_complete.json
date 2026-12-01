@@ -1,0 +1,9 @@
+{
+  "run_signature": "516e05852bc713c79685210069e484f426f85e408957991f5e2080049af7b382",
+  "artifacts": {
+    "models/resnet18_small_stem_seed42.pt": "c7c5671ad94766b0c8bb7ec3640c19e031b28a7a6151d8c7c9947e290d46747f",
+    "resnet18_small_stem_seed42_history.csv": "fff7428cc7052f7782f771c678a2a0a4727eb8d787ece47d758686a412f25afb",
+    "resnet18_small_stem_seed42_cost.json": "5ddffd4bf6509e38b2ea6b0f3317f27b463f5dfad1f00405095c0856c5002593"
+  },
+  "completed_utc": "2026-11-30T09:37:31.327522+00:00"
+}
