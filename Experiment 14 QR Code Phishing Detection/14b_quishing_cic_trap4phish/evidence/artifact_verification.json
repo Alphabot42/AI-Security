@@ -47,20 +47,20 @@
     {
       "file": "representation_attack_results.csv",
       "source_sha256": "645346b683ce8699691c2cbd517b7c1bcf98048043af8fe9c29557405b7499b1",
-      "publication_sha256": "f73c3d86491f35f0fa7c9694d0801b9bc8361b04c3f8231082ad16eccc730b9b",
-      "change": "Raw payload columns omitted; IDs, scores, budgets and outcomes retained."
+      "publication_sha256": "9dacbc144a9e342713443235064853e504537c27e31a62b0889ced7bfcf97f2a",
+      "change": "Raw payload columns omitted; IDs, scores, budgets and outcomes retained; publication CSV line endings normalized to LF."
     },
     {
       "file": "pixel_attack_results.csv",
       "source_sha256": "b1604fdabf1b893a007ff16a06cba792ea622e3f65c020963561d9bd8c3a634a",
-      "publication_sha256": "e71abffaf789f0e79bcae8a562eaea982a1fb5f1b17467f0ed638c586aaa60ee",
-      "change": "Raw payload columns omitted; IDs, scores, budgets and outcomes retained."
+      "publication_sha256": "b1604fdabf1b893a007ff16a06cba792ea622e3f65c020963561d9bd8c3a634a",
+      "change": "Raw payload columns omitted; IDs, scores, budgets and outcomes retained; publication CSV line endings normalized to LF."
     },
     {
       "file": "transformation_results.csv",
       "source_sha256": "df82c10d0e343c7ac87587ea2ddfabd3f1f6aea1e5480b6177d5f674cdde8617",
-      "publication_sha256": "c471673a06253e1c7f43338c53d0f27d82975beb85b5bbc966d199ae010eed84",
-      "change": "Raw payload columns omitted; IDs, scores, budgets and outcomes retained."
+      "publication_sha256": "df82c10d0e343c7ac87587ea2ddfabd3f1f6aea1e5480b6177d5f674cdde8617",
+      "change": "Raw payload columns omitted; IDs, scores, budgets and outcomes retained; publication CSV line endings normalized to LF."
     }
   ],
   "membership_checks": {
