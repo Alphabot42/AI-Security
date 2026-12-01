@@ -1,3 +1,7 @@
+<p align="center">
+  ⭐ <b>If you find this work useful, consider starring the repository!</b>
+</p>
+
 # Experiment 14b - QR phishing detection on CIC-Trap4Phish
 
 **Author: Alphabot42 - Natacha**  
@@ -64,3 +68,4 @@ On 200 examined selection sources, 116 initially detected, decodable resized ima
 Digital prediction flips count as valid evasions only under the experiment's stored-file, decoding and payload constraints. Decoder abstention is an availability outcome, not phishing detection. The limited hostname-case and unreserved-path searches test representations explicitly covered by normalization, not arbitrary URL robustness.
 
 Grouped partitions address defined recurrence mechanisms; they do not prove complete independence from all external datasets. Fixed-model group-bootstrap intervals do not include fitting, model-selection or partition uncertainty. These results do not establish physical-camera robustness or production readiness.
+
