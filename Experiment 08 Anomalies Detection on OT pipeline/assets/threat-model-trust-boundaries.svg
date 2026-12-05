@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="930" viewBox="0 0 1600 930"><rect width="100%" height="100%" fill="white"/><defs><marker id="n" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8 Z" fill="#102f49"/></marker><marker id="g" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8 Z" fill="#23774e"/></marker><marker id="r" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8 Z" fill="#b93035"/></marker><marker id="o" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8 Z" fill="#c77a19"/></marker></defs>
+<g font-family="DejaVu Sans, sans-serif" fill="#102f49">
+<text x="45" y="60" font-size="32" font-weight="bold">IQA MVP — Trust boundaries and attack surface</text><path d="M45 79 H1555" stroke="#102f49" stroke-width="2"/>
+<rect x="35" y="115" width="300" height="690" rx="15" fill="#e6eef5" stroke="#102f49" stroke-width="2.5" stroke-dasharray="10 6"/>
+<text x="185.0" y="153" font-size="21" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="185.0" dy="0">Business user zone</tspan></text>
+<rect x="375" y="115" width="365" height="690" rx="15" fill="#e1f3e8" stroke="#23774e" stroke-width="2.5" stroke-dasharray="10 6"/>
+<text x="557.5" y="153" font-size="21" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="557.5" dy="0">Application boundary</tspan></text>
+<rect x="780" y="115" width="385" height="690" rx="15" fill="#f1f3f5" stroke="#102f49" stroke-width="2.5" stroke-dasharray="10 6"/>
+<text x="972.5" y="153" font-size="21" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="972.5" dy="0">Governance and data stores</tspan></text>
+<rect x="1205" y="115" width="360" height="690" rx="15" fill="#fff2dd" stroke="#c77a19" stroke-width="2.5" stroke-dasharray="10 6"/>
+<text x="1385.0" y="153" font-size="21" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="1385.0" dy="0">MLOps orchestration</tspan></text>
+<rect x="65" y="215" width="240" height="125" rx="15" fill="white" stroke="#102f49" stroke-width="2.5"/>
+<text x="185.0" y="272.0" font-size="20" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="185.0" dy="0">Sophie / Marc</tspan><tspan x="185.0" dy="25.0">Streamlit UI</tspan></text>
+<rect x="405" y="215" width="305" height="150" rx="15" fill="white" stroke="#23774e" stroke-width="2.5"/>
+<text x="557.5" y="272.9" font-size="19" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="557.5" dy="0">FastAPI IQA API</tspan><tspan x="557.5" dy="23.75">/predict · /feedback</tspan><tspan x="557.5" dy="23.75">/model/version</tspan></text>
+<rect x="405" y="490" width="305" height="125" rx="15" fill="#fbe9e9" stroke="#b93035" stroke-width="2.5"/>
+<text x="557.5" y="547.275" font-size="19" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="557.5" dy="0">Admin endpoint</tspan><tspan x="557.5" dy="23.75">/admin/reload-model</tspan></text>
+<rect x="815" y="205" width="315" height="150" rx="15" fill="white" stroke="#102f49" stroke-width="2.5"/>
+<text x="972.5" y="263.8" font-size="18" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="972.5" dy="0">PostgreSQL iqa_metadata</tspan><tspan x="972.5" dy="22.5">Predictions, feedback,</tspan><tspan x="972.5" dy="22.5">incidents</tspan></text>
+<rect x="815" y="405" width="315" height="145" rx="15" fill="white" stroke="#102f49" stroke-width="2.5"/>
+<text x="972.5" y="461.3" font-size="18" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="972.5" dy="0">MLflow Registry</tspan><tspan x="972.5" dy="22.5">Model source of truth</tspan><tspan x="972.5" dy="22.5">prod · candidate · archived</tspan></text>
+<rect x="815" y="600" width="315" height="125" rx="15" fill="white" stroke="#102f49" stroke-width="2.5"/>
+<text x="972.5" y="657.55" font-size="18" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="972.5" dy="0">MinIO artifacts</tspan><tspan x="972.5" dy="22.5">Models, heatmaps, datasets</tspan></text>
+<rect x="1230" y="205" width="310" height="150" rx="15" fill="white" stroke="#c77a19" stroke-width="2.5"/>
+<text x="1385.0" y="262.9" font-size="19" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="1385.0" dy="0">Airflow DAGs</tspan><tspan x="1385.0" dy="23.75">Ingestion, replay,</tspan><tspan x="1385.0" dy="23.75">lifecycle, monitoring</tspan></text>
+<rect x="1230" y="405" width="310" height="125" rx="15" fill="white" stroke="#c77a19" stroke-width="2.5"/>
+<text x="1385.0" y="462.0" font-size="20" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="1385.0" dy="0">Candidate dataset</tspan><tspan x="1385.0" dy="25.0">Good only · ROI OK</tspan></text>
+<rect x="1230" y="600" width="310" height="125" rx="15" fill="white" stroke="#c77a19" stroke-width="2.5"/>
+<text x="1385.0" y="657.275" font-size="19" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="1385.0" dy="0">Feature AE train / eval</tspan><tspan x="1385.0" dy="23.75">Quality gates</tspan></text>
+<path d="M305 277 H405" fill="none" stroke="#102f49" stroke-width="3" stroke-linejoin="round" marker-end="url(#n)"/>
+<path d="M710 277 H815" fill="none" stroke="#102f49" stroke-width="3" stroke-linejoin="round" marker-end="url(#n)"/>
+<path d="M710 542 H760 V475 H815" fill="none" stroke="#b93035" stroke-width="3" stroke-linejoin="round" marker-end="url(#r)"/>
+<path d="M815 662 H750 V585 H710" fill="none" stroke="#b93035" stroke-width="3" stroke-linejoin="round" marker-end="url(#r)"/>
+<path d="M1130 455 H1230" fill="none" stroke="#102f49" stroke-width="3" stroke-linejoin="round" marker-end="url(#n)"/>
+<path d="M1385 355 V405" fill="none" stroke="#c77a19" stroke-width="3" stroke-linejoin="round" marker-end="url(#o)"/>
+<path d="M1385 530 V600" fill="none" stroke="#c77a19" stroke-width="3" stroke-linejoin="round" marker-end="url(#o)"/>
+<path d="M1230 662 H1185 V510 H1130" fill="none" stroke="#c77a19" stroke-width="3" stroke-linejoin="round" marker-end="url(#o)"/>
+<text x="557.5" y="760" font-size="18" font-weight="700" fill="#23774e" text-anchor="middle"><tspan x="557.5" dy="0">B1: External input</tspan><tspan x="557.5" dy="22.5">to the API</tspan></text>
+<text x="972.5" y="760" font-size="18" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="972.5" dy="0">B2: Registry, metadata</tspan><tspan x="972.5" dy="22.5">and artifacts</tspan></text>
+<text x="1385.0" y="760" font-size="18" font-weight="700" fill="#c77a19" text-anchor="middle"><tspan x="1385.0" dy="0">B3: Lifecycle</tspan><tspan x="1385.0" dy="22.5">automation</tspan></text>
+<rect x="45" y="830" width="1510" height="68" rx="15" fill="#f6f7f8" stroke="#102f49" stroke-width="2.5"/>
+<text x="800" y="858" font-size="19" font-weight="400" fill="#102f49" text-anchor="middle"><tspan x="800" dy="0">Security focus: validate inputs, preserve traceability, protect reload,</tspan><tspan x="800" dy="23.75">keep MLflow as source of truth and block unsafe training candidates.</tspan></text>
+</g></svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="860" viewBox="0 0 1600 860"><rect width="100%" height="100%" fill="white"/><defs><marker id="n" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8 Z" fill="#102f49"/></marker><marker id="g" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8 Z" fill="#23774e"/></marker><marker id="r" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8 Z" fill="#b93035"/></marker><marker id="o" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8 Z" fill="#c77a19"/></marker></defs>
+<g font-family="DejaVu Sans, sans-serif" fill="#102f49">
+<text x="45" y="60" font-size="32" font-weight="bold">Feedback poisoning — Attack path and MVP defenses</text><path d="M45 79 H1555" stroke="#102f49" stroke-width="2"/>
+<text x="45" y="127" font-size="24" font-weight="700" fill="#b93035" text-anchor="start"><tspan x="45" dy="0">Attack path</tspan></text>
+<rect x="45" y="160" width="235" height="120" rx="15" fill="#fbe9e9" stroke="#b93035" stroke-width="2.5"/>
+<text x="162.5" y="214.775" font-size="19" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="162.5" dy="0">Invalid or</tspan><tspan x="162.5" dy="23.75">malicious feedback</tspan></text>
+<rect x="45" y="420" width="235" height="135" rx="15" fill="#e1f3e8" stroke="#23774e" stroke-width="2.5"/>
+<text x="162.5" y="460.05" font-size="18" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="162.5" dy="0">prediction_id</tspan><tspan x="162.5" dy="22.5">required</tspan><tspan x="162.5" dy="22.5">Feedback after</tspan><tspan x="162.5" dy="22.5">prediction</tspan></text>
+<path d="M162.5 280 V420" fill="none" stroke="#102f49" stroke-width="3" stroke-linejoin="round" marker-end="url(#n)"/>
+<path d="M280 220 H300" fill="none" stroke="#b93035" stroke-width="3" stroke-linejoin="round" marker-end="url(#r)"/>
+<path d="M280 487 H300" fill="none" stroke="#23774e" stroke-width="3" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="300" y="160" width="235" height="120" rx="15" fill="#fbe9e9" stroke="#b93035" stroke-width="2.5"/>
+<text x="417.5" y="214.775" font-size="19" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="417.5" dy="0">Defective piece</tspan><tspan x="417.5" dy="23.75">marked conforming</tspan></text>
+<rect x="300" y="420" width="235" height="135" rx="15" fill="#e1f3e8" stroke="#23774e" stroke-width="2.5"/>
+<text x="417.5" y="471.3" font-size="18" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="417.5" dy="0">Ground truth</tspan><tspan x="417.5" dy="22.5">controls training</tspan><tspan x="417.5" dy="22.5">eligibility</tspan></text>
+<path d="M417.5 280 V420" fill="none" stroke="#102f49" stroke-width="3" stroke-linejoin="round" marker-end="url(#n)"/>
+<path d="M535 220 H555" fill="none" stroke="#b93035" stroke-width="3" stroke-linejoin="round" marker-end="url(#r)"/>
+<path d="M535 487 H555" fill="none" stroke="#23774e" stroke-width="3" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="555" y="160" width="235" height="120" rx="15" fill="#fbe9e9" stroke="#b93035" stroke-width="2.5"/>
+<text x="672.5" y="214.775" font-size="19" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="672.5" dy="0">Candidate dataset</tspan><tspan x="672.5" dy="23.75">contaminated</tspan></text>
+<rect x="555" y="420" width="235" height="135" rx="15" fill="#e1f3e8" stroke="#23774e" stroke-width="2.5"/>
+<text x="672.5" y="482.55" font-size="18" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="672.5" dy="0">Good-only and</tspan><tspan x="672.5" dy="22.5">ROI OK filters</tspan></text>
+<path d="M672.5 280 V420" fill="none" stroke="#102f49" stroke-width="3" stroke-linejoin="round" marker-end="url(#n)"/>
+<path d="M790 220 H810" fill="none" stroke="#b93035" stroke-width="3" stroke-linejoin="round" marker-end="url(#r)"/>
+<path d="M790 487 H810" fill="none" stroke="#23774e" stroke-width="3" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="810" y="160" width="235" height="120" rx="15" fill="#fbe9e9" stroke="#b93035" stroke-width="2.5"/>
+<text x="927.5" y="214.775" font-size="19" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="927.5" dy="0">Feature AE learns</tspan><tspan x="927.5" dy="23.75">defect as normal</tspan></text>
+<rect x="810" y="420" width="235" height="135" rx="15" fill="#e1f3e8" stroke="#23774e" stroke-width="2.5"/>
+<text x="927.5" y="482.55" font-size="18" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="927.5" dy="0">Frozen validation</tspan><tspan x="927.5" dy="22.5">set excluded</tspan></text>
+<path d="M927.5 280 V420" fill="none" stroke="#102f49" stroke-width="3" stroke-linejoin="round" marker-end="url(#n)"/>
+<path d="M1045 220 H1065" fill="none" stroke="#b93035" stroke-width="3" stroke-linejoin="round" marker-end="url(#r)"/>
+<path d="M1045 487 H1065" fill="none" stroke="#23774e" stroke-width="3" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="1065" y="160" width="235" height="120" rx="15" fill="#fbe9e9" stroke="#b93035" stroke-width="2.5"/>
+<text x="1182.5" y="214.775" font-size="19" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="1182.5" dy="0">False negative risk</tspan><tspan x="1182.5" dy="23.75">in production</tspan></text>
+<rect x="1065" y="420" width="235" height="135" rx="15" fill="#e1f3e8" stroke="#23774e" stroke-width="2.5"/>
+<text x="1182.5" y="482.55" font-size="18" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="1182.5" dy="0">False negative</tspan><tspan x="1182.5" dy="22.5">creates incident</tspan></text>
+<path d="M1182.5 280 V420" fill="none" stroke="#102f49" stroke-width="3" stroke-linejoin="round" marker-end="url(#n)"/>
+<path d="M1300 220 H1320" fill="none" stroke="#b93035" stroke-width="3" stroke-linejoin="round" marker-end="url(#r)"/>
+<path d="M1300 487 H1320" fill="none" stroke="#23774e" stroke-width="3" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="1320" y="160" width="235" height="120" rx="15" fill="#fbe9e9" stroke="#b93035" stroke-width="2.5"/>
+<text x="1437.5" y="214.775" font-size="19" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="1437.5" dy="0">Unsafe promotion</tspan><tspan x="1437.5" dy="23.75">attempt</tspan></text>
+<rect x="1320" y="420" width="235" height="135" rx="15" fill="#e1f3e8" stroke="#23774e" stroke-width="2.5"/>
+<text x="1437.5" y="482.55" font-size="18" font-weight="700" fill="#102f49" text-anchor="middle"><tspan x="1437.5" dy="0">Quality gates</tspan><tspan x="1437.5" dy="22.5">block promotion</tspan></text>
+<path d="M1437.5 280 V420" fill="none" stroke="#102f49" stroke-width="3" stroke-linejoin="round" marker-end="url(#n)"/>
+<text x="45" y="596" font-size="24" font-weight="700" fill="#23774e" text-anchor="start"><tspan x="45" dy="0">MVP defense chain</tspan></text>
+<rect x="45" y="645" width="1510" height="125" rx="15" fill="#f6f7f8" stroke="#102f49" stroke-width="2.5"/>
+<text x="70" y="684" font-size="24" font-weight="700" fill="#102f49" text-anchor="start"><tspan x="70" dy="0">Security objective</tspan></text>
+<text x="70" y="720" font-size="22" font-weight="400" fill="#102f49" text-anchor="start"><tspan x="70" dy="0">A wrong display decision can be reviewed, but a known defective piece</tspan><tspan x="70" dy="27.5">must never become eligible for normal training.</tspan></text>
+</g></svg>
