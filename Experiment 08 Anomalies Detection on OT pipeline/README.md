@@ -79,10 +79,10 @@ This portfolio entry specifically highlights my AI Security and SecMLOps contrib
 
 | Phase | What to explore | Folder |
 | --- | --- | --- |
-| Data Product Management | Industrial problem, stakeholders, product vision, initial MVP and success criteria | [01 — Data Product Management](01-data-product-management/) |
-| Data Science | Datasets, EDA, model experiments, heatmaps, metrics and failure analysis | [02 — Data Science](02-data-science/) |
-| MLOps / SecMLOps | End-to-end architecture, deployment, replay, drift and secure model lifecycle | [03 — MLOps / SecMLOps](03-mlops-secmlops/) |
-| Security reports | Threat modeling, security controls, governance, test and acceptance evidence | [04 — Security reports](04-security-reports/) |
+| Data Product Management | Industrial problem, stakeholders, product vision, initial MVP and success criteria | [01 — Data Product Management](Reports_and_PowerPoint/01-data-product-management/) |
+| Data Science | Datasets, EDA, model experiments, heatmaps, metrics and failure analysis | [02 — Data Science](Reports_and_PowerPoint/02-data-science/) |
+| MLOps / SecMLOps | End-to-end architecture, deployment, replay, drift and secure model lifecycle | [03 — MLOps / SecMLOps](Reports_and_PowerPoint/03-mlops-secmlops/) |
+| Security reports | Threat modeling, security controls, governance, test and acceptance evidence | [04 — Security reports](Reports_and_PowerPoint/04-security-reports/) |
 
 ## Project at a glance
 
@@ -95,7 +95,7 @@ This portfolio entry specifically highlights my AI Security and SecMLOps contrib
 | --- | --- | --- |
 | Industrial quality risks, stakeholder needs, product framing and human oversight | MVTec AD and HSS-IAD, good-only learning, ROI, heatmaps and evaluation | Versioned datasets and models, security gates, governed feedback, drift correction and deployment |
 | February 2026 | June 2026 | July 2026 |
-| [Presentation](01-data-product-management/DPM_Presentation_FR.pptx) | [Final report EN](02-data-science/IQA_Report_DataScience_EN_v11.pdf) | [Final report EN](03-mlops-secmlops/IQA_MLOps_Report_EN_Final.docx) |
+| [Presentation](Reports_and_PowerPoint/01-data-product-management/DPM_Presentation_FR.pptx) | [Final report EN](Reports_and_PowerPoint/02-data-science/IQA_Report_DataScience_EN_v11.pdf) | [Final report EN](Reports_and_PowerPoint/03-mlops-secmlops/IQA_MLOps_Report_EN_Final.docx) |
 
 ![Representative industrial image datasets, defects and ground truth](assets/industrial-dataset-examples.png)
 
@@ -193,7 +193,7 @@ The two AUPIMO values reflect different evaluation conditions; they are not inte
 
 The dataset summaries are reported experimental aggregates, not a claim that one identical configuration achieved every result. The gap demonstrates why academic benchmark performance must not be extrapolated to all industrial part families. Good-only learning, tailored preprocessing, business ROI, localized heatmaps and calibrated decisions form the foundation of the MLOps phase. The specialized Casting pipeline was carried forward into the governed replay lifecycle.
 
-The Data Science deliverables include comparative EDA and project Streamlit applications, inference and benchmark pages, Casting inspection views, notebooks, experiment artifacts and reproducibility instructions. See the [Data Science report (EN)](02-data-science/IQA_Report_DataScience_EN_v11.pdf) and [defense slides (FR)](02-data-science/IQA_DataScience_Defense_FR.pptx) for the complete experimental trajectory.
+The Data Science deliverables include comparative EDA and project Streamlit applications, inference and benchmark pages, Casting inspection views, notebooks, experiment artifacts and reproducibility instructions. See the [Data Science report (EN)](Reports_and_PowerPoint/02-data-science/IQA_Report_DataScience_EN_v11.pdf) and [defense slides (FR)](Reports_and_PowerPoint/02-data-science/IQA_DataScience_Defense_FR.pptx) for the complete experimental trajectory.
 
 ## MLOps: from prototype to governed operation
 
@@ -231,7 +231,7 @@ The stores have distinct responsibilities: MLflow Registry determines the approv
 
 The final Streamlit inspector interface displays raw images, heatmaps, Green/Orange/Red verdicts, part and lot identifiers, and divergence review. The manager view exposes volumes, conformity, Orange/Red rates, drift alerts, active models and lifecycle history. In contrast with the original DPM concept of direct learning from operator corrections, the secured implementation deliberately makes `human_sophie` feedback display-only. `oracle_gt` (dataset ground truth in the replay) alone can close feedback and authorize eligible conforming samples, subject to further rules.
 
-The defense used reproducible replay because training could not fit within the presentation time. Runtime evidence included Airflow DAG runs, MLflow Registry versions, MinIO artifacts and checksums, Grafana lifecycle/drift views and Streamlit review. These demonstrate the implemented chain, not live industrial deployment. See the [MLOps report (EN)](03-mlops-secmlops/IQA_MLOps_Report_EN_Final.docx) and [defense slides (FR)](03-mlops-secmlops/IQA_MLOps_Defense_FR.pptx).
+The defense used reproducible replay because training could not fit within the presentation time. Runtime evidence included Airflow DAG runs, MLflow Registry versions, MinIO artifacts and checksums, Grafana lifecycle/drift views and Streamlit review. These demonstrate the implemented chain, not live industrial deployment. See the [MLOps report (EN)](Reports_and_PowerPoint/03-mlops-secmlops/IQA_MLOps_Report_EN_Final.docx) and [defense slides (FR)](Reports_and_PowerPoint/03-mlops-secmlops/IQA_MLOps_Defense_FR.pptx).
 
 ## AI Security and SecMLOps challenges
 
@@ -281,7 +281,7 @@ The architecture separates entry policy, AI business governance, inference, life
 
 ![Threat model trust boundaries and attack surface](assets/threat-model-trust-boundaries.png)
 
-The original [AI Security Threat Model Report](04-security-reports/phase1/IQA_AI_Security_Threat_Model_Report.docx) identifies assets, attack surfaces, trust boundaries, threat priorities, attack scenarios, control ownership, planned security tests and residual risks. It maps risks to the **OWASP Machine Learning Security Top 10, MITRE ATLAS and MITRE ATT&CK** as analytical references.
+The original [AI Security Threat Model Report](Reports_and_PowerPoint/04-security-reports/IQA_AI_Security_Threat_Model_Report.docx) identifies assets, attack surfaces, trust boundaries, threat priorities, attack scenarios, control ownership, planned security tests and residual risks. It maps risks to the **OWASP Machine Learning Security Top 10, MITRE ATLAS and MITRE ATT&CK** as analytical references.
 
 The following IDs follow the detailed report (the lightweight repository threat-model index uses a different, API-focused numbering). The mapping describes threat analysis, not a claim that every framework technique was experimentally reproduced.
 
@@ -300,7 +300,7 @@ The following IDs follow the detailed report (the lightweight repository threat-
 
 **Framework mapping from the report:** OWASP ML01 Input Manipulation, ML02 Data Poisoning, ML06 AI Supply Chain, ML08 Model Skewing, ML09 Output Integrity and ML10 Model Poisoning. MITRE ATLAS provides the adversarial-ML lens; ATT&CK provides complementary credential-access and impact context. No claim is made of an exhaustive red-team evaluation.
 
-[Detailed threat model](04-security-reports/phase1/IQA_AI_Security_Threat_Model_Report.docx) · [Repository threat model](https://github.com/Alphabot42/iqa-mlops/blob/main/docs/security/threat-model-mvp.md) · [Governance matrix](https://github.com/Alphabot42/iqa-mlops/blob/main/docs/governance/iqa-phase1-governance-matrix.md)
+[Detailed threat model](Reports_and_PowerPoint/04-security-reports/IQA_AI_Security_Threat_Model_Report.docx) · [Repository threat model](https://github.com/Alphabot42/iqa-mlops/blob/main/docs/security/threat-model-mvp.md) · [Governance matrix](https://github.com/Alphabot42/iqa-mlops/blob/main/docs/governance/iqa-phase1-governance-matrix.md)
 
 ## Feedback and training data poisoning
 
@@ -379,7 +379,7 @@ Kong was selected over a reverse-proxy-only approach for explicit, versioned, ro
 
 The application validates schemas with Pydantic (`extra="forbid"`), mandatory identifiers and structured errors. The service-token check is configuration-dependent; full enterprise OAuth/RBAC and hardened secret management remain out of scope. The seven dedicated Kong contract tests inspect declarative policy; they are not a full network penetration test.
 
-[Gateway comparison presentation](03-mlops-secmlops/IQA_Kong_vs_NGINX_All_Gateways.pptx) · [Kong policy](https://github.com/Alphabot42/iqa-mlops/blob/main/deploy/kong/kong.yml) · [API schemas](https://github.com/Alphabot42/iqa-mlops/blob/main/src/iqa/api/schemas.py)
+[Gateway comparison presentation](Reports_and_PowerPoint/03-mlops-secmlops/IQA_Kong_vs_NGINX_All_Gateways.pptx) · [Kong policy](https://github.com/Alphabot42/iqa-mlops/blob/main/deploy/kong/kong.yml) · [API schemas](https://github.com/Alphabot42/iqa-mlops/blob/main/src/iqa/api/schemas.py)
 
 ## Auditability, monitoring and incident management
 
@@ -444,8 +444,8 @@ Counts are test function definitions in the inspected repository, not unique att
 
 | Validation campaign | Recorded result | Evidence |
 | --- | --- | --- |
-| Phase 1 server acceptance | 10 security, 21 API skeleton, 92 full-suite tests passed | [Recipe report](04-security-reports/phase1/IQA_Phase1_Recipe_Report_EN.docx) |
-| Phase 2 governance and PostgreSQL | 95 targeted tests; later 464 passed, 11 skipped; 9 PostgreSQL tests passed | [Governance report](04-security-reports/phase2/IQA_Phase2_AI_Security_Governance_Report_EN.pdf), [Recipe](04-security-reports/phase2/IQA_Phase2_Recipe_Report_EN.pdf) |
+| Phase 1 server acceptance | 10 security, 21 API skeleton, 92 full-suite tests passed | [Recipe report](Reports_and_PowerPoint/04-security-reports/IQA_Phase1_Recipe_Report_EN.docx) |
+| Phase 2 governance and PostgreSQL | 95 targeted tests; later 464 passed, 11 skipped; 9 PostgreSQL tests passed | [Governance report](Reports_and_PowerPoint/04-security-reports/IQA_Phase2_AI_Security_Governance_Report_EN.pdf), [Recipe](Reports_and_PowerPoint/04-security-reports/IQA_Phase2_Recipe_Report_EN.pdf) |
 | Phase 3 NAT12 | 684 passed; real CUDA inference and integrity evidence | [CUDA validation](https://github.com/Alphabot42/iqa-mlops/blob/main/docs/nat12-cuda-validation-evidence.md) |
 | Phase 3 NAT14 | 686 passed; 7 PostgreSQL contract tests passed | [Transactional validation](https://github.com/Alphabot42/iqa-mlops/tree/main/reports/phase3/nat14_validation) |
 | Phase 3 NAT16 | 701 passed, 11 skipped; 2 persistent-signal tests and real Airflow DagBag import | [Lifecycle evidence](https://github.com/Alphabot42/iqa-mlops/tree/main/reports/phase3/nat16_validation) |
@@ -473,22 +473,24 @@ The delivered system is an academic replay-based MVP on a single GPU server. Fur
 
 ## Reports and presentations
 
+[Complete document catalog — reports and presentations](Reports_and_PowerPoint/README.md).
+
 The reports and presentations below are collected locally in this experiment to document all project phases and the security implementation. The original reports retain their original classification labels and must be cleared for public redistribution before publishing.
 
 | Phase | Deliverable | Local document |
 | --- | --- | --- |
-| DPM | Product framing and initial design | [PPTX — FR](01-data-product-management/DPM_Presentation_FR.pptx) |
-| Data Science | Final report V11 | [PDF — EN](02-data-science/IQA_Report_DataScience_EN_v11.pdf) · [PDF — FR](02-data-science/IQA_Report_DataScience_FR_v11.pdf) |
-| Data Science | Final defense | [PPTX — FR](02-data-science/IQA_DataScience_Defense_FR.pptx) |
-| MLOps | Final report | [DOCX — EN](03-mlops-secmlops/IQA_MLOps_Report_EN_Final.docx) |
-| MLOps | Final defense | [PPTX — FR](03-mlops-secmlops/IQA_MLOps_Defense_FR.pptx) |
-| SecMLOps | Gateway comparison and defense in depth | [PPTX — FR](03-mlops-secmlops/IQA_Kong_vs_NGINX_All_Gateways.pptx) |
-| Security Phase 1 | AI Security Threat Model | [DOCX](04-security-reports/phase1/IQA_AI_Security_Threat_Model_Report.docx) |
-| Security Phase 1 | API, Feedback, Schemas, Metrics & AI Security Governance | [DOCX](04-security-reports/phase1/IQA_Phase1_API_Feedback_Schemas_Metrics_AI_Security_Governance.docx) |
-| Security Phase 1 | Recipe / acceptance report | [DOCX — EN](04-security-reports/phase1/IQA_Phase1_Recipe_Report_EN.docx) |
-| Security Phase 2 | AI Security Governance, final V3 | [PDF — EN](04-security-reports/phase2/IQA_Phase2_AI_Security_Governance_Report_EN.pdf) |
-| Security Phase 2 | Recipe / validation report | [PDF — EN](04-security-reports/phase2/IQA_Phase2_Recipe_Report_EN.pdf) |
-| Security Phase 2 | Tutorial and reproduction guide V4 | [DOCX — EN](04-security-reports/phase2/IQA_Phase2_Tutorial_Report_EN_v4.docx) |
+| DPM | Product framing and initial design | [PPTX — FR](Reports_and_PowerPoint/01-data-product-management/DPM_Presentation_FR.pptx) |
+| Data Science | Final report V11 | [PDF — EN](Reports_and_PowerPoint/02-data-science/IQA_Report_DataScience_EN_v11.pdf) · [PDF — FR](Reports_and_PowerPoint/02-data-science/IQA_Report_DataScience_FR_v11.pdf) |
+| Data Science | Final defense | [PPTX — FR](Reports_and_PowerPoint/02-data-science/IQA_DataScience_Defense_FR.pptx) |
+| MLOps | Final report | [DOCX — EN](Reports_and_PowerPoint/03-mlops-secmlops/IQA_MLOps_Report_EN_Final.docx) |
+| MLOps | Final defense | [PPTX — FR](Reports_and_PowerPoint/03-mlops-secmlops/IQA_MLOps_Defense_FR.pptx) |
+| SecMLOps | Gateway comparison and defense in depth | [PPTX — FR](Reports_and_PowerPoint/03-mlops-secmlops/IQA_Kong_vs_NGINX_All_Gateways.pptx) |
+| Security Phase 1 | AI Security Threat Model | [DOCX](Reports_and_PowerPoint/04-security-reports/IQA_AI_Security_Threat_Model_Report.docx) |
+| Security Phase 1 | API, Feedback, Schemas, Metrics & AI Security Governance | [DOCX](Reports_and_PowerPoint/04-security-reports/IQA_Phase1_API_Feedback_Schemas_Metrics_AI_Security_Governance.docx) |
+| Security Phase 1 | Recipe / acceptance report | [DOCX — EN](Reports_and_PowerPoint/04-security-reports/IQA_Phase1_Recipe_Report_EN.docx) |
+| Security Phase 2 | AI Security Governance, final V3 | [PDF — EN](Reports_and_PowerPoint/04-security-reports/IQA_Phase2_AI_Security_Governance_Report_EN.pdf) |
+| Security Phase 2 | Recipe / validation report | [PDF — EN](Reports_and_PowerPoint/04-security-reports/IQA_Phase2_Recipe_Report_EN.pdf) |
+| Security Phase 2 | Tutorial and reproduction guide V4 | [DOCX — EN](Reports_and_PowerPoint/04-security-reports/IQA_Phase2_Tutorial_Report_EN_v4.docx) |
 
 ## Full IQA project repository
 
